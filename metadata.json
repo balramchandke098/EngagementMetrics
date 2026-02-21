@@ -1,0 +1,5 @@
+{
+  "name": "EngagementMetrics",
+  "description": "An application to generate and visualize Instagram profile engagement charts using AI. Enter an Instagram handle to see a simulated engagement analysis.",
+  "requestFramePermissions": []
+}
